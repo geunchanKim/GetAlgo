@@ -8,3 +8,4 @@ a.exe
 setting.json
 *.o
 *.o.dSYM
+input.txt
